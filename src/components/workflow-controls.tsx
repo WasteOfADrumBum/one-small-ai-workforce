@@ -7,9 +7,11 @@ import { useState } from "react";
 interface WorkflowControlsProps {
   projectSlug: string;
   runId?: string;
+  /** The run is waiting on human approval; Advance stays disabled until it is decided. */
+  paused?: boolean;
 }
 
-export function WorkflowControls({ projectSlug, runId }: WorkflowControlsProps) {
+export function WorkflowControls({ projectSlug, runId, paused = false }: WorkflowControlsProps) {
   const router = useRouter();
   const [loading, setLoading] = useState(false);
 
@@ -37,7 +39,7 @@ export function WorkflowControls({ projectSlug, runId }: WorkflowControlsProps) 
       <Button onClick={start} loading={loading} color="primary">
         Start Simulated Workflow
       </Button>
-      <Button onClick={step} disabled={!runId || loading} variant="outline">
+      <Button onClick={step} disabled={!runId || loading || paused} variant="outline">
         Advance One Step
       </Button>
     </div>

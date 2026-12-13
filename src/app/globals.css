@@ -13,7 +13,9 @@ body {
   font-family: var(--font-geist-sans), Inter, system-ui, -apple-system, sans-serif;
 }
 
-a {
+/* Only the nav's button links drop link styling; content links keep color and underline (WCAG F73).
+   :where() keeps the old low specificity so the .os-btn classes still win. */
+:where(.osaw-nav-links) a {
   color: inherit;
   text-decoration: none;
 }

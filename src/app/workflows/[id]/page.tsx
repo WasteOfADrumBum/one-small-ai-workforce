@@ -36,7 +36,7 @@ export default async function WorkflowDetailPage({ params }: WorkflowDetailPageP
           <p>Project: {run.project.name}</p>
           <p>Budget: ${Number(run.totalBudgetUsd).toFixed(2)}</p>
           <p>Spent: ${Number(run.spentUsd).toFixed(2)}</p>
-          <WorkflowControls projectSlug={run.project.slug} runId={run.id} />
+          <WorkflowControls projectSlug={run.project.slug} runId={run.id} paused={run.status === "PAUSED"} />
         </CardBody>
       </Card>
 
