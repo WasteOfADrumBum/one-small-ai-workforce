@@ -14,7 +14,11 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Authentication required" }, { status: 401 });
   }
 
-  const body = schema.parse(await request.json());
+  const parsed = schema.safeParse(await request.json().catch(() => null));
+  if (!parsed.success) {
+    return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
+  }
+  const body = parsed.data;
   const run = await startWorkflowForProject(body.projectSlug);
   return NextResponse.json({ runId: run.id }, { status: 201 });
 }

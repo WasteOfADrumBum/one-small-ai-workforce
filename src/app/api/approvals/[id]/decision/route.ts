@@ -18,7 +18,11 @@ export async function POST(request: Request, context: RouteContext) {
     return NextResponse.json({ error: "Authentication required" }, { status: 401 });
   }
 
-  const body = schema.parse(await request.json());
+  const parsed = schema.safeParse(await request.json().catch(() => null));
+  if (!parsed.success) {
+    return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
+  }
+  const body = parsed.data;
   const { id } = await context.params;
 
   await applyApproval(id, body.decision, session.user?.email ?? "unknown@onesmall.company");

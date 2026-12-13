@@ -120,6 +120,11 @@ export async function stepWorkflow(runId: string): Promise<WorkflowRun> {
     return run;
   }
 
+  // A run waiting on human approval only moves on through applyApproval.
+  if (run.status === WorkflowStatus.PAUSED || run.tasks.some((task) => task.status === TaskStatus.BLOCKED)) {
+    return run;
+  }
+
   const approvedTaskIds = new Set(run.approvals.map((approval) => approval.workflowTaskId));
   const transition = getNextTransition(run.tasks, approvedTaskIds);
 
@@ -229,10 +234,14 @@ export async function applyApproval(
   }
 
   const status = decision === "approve" ? ApprovalStatus.APPROVED : ApprovalStatus.REJECTED;
-  await prisma.approval.update({
-    where: { id: approvalId },
+  // Claim the decision atomically: only the request that flips it from PENDING applies it.
+  const claimed = await prisma.approval.updateMany({
+    where: { id: approvalId, status: ApprovalStatus.PENDING },
     data: { status, decidedBy, decidedAt: new Date() },
   });
+  if (claimed.count === 0) {
+    return;
+  }
 
   if (decision === "approve") {
     const task = await prisma.workflowTask.update({
