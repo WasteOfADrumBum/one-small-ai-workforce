@@ -13,13 +13,14 @@
     "format": "prettier --check .",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
-    "db:seed": "node prisma/seed.mjs",
+    "db:seed": "node --env-file-if-exists=.env prisma/seed.mjs",
     "prebuild": "prisma generate",
     "postinstall": "prisma generate"
   },
   "dependencies": {
     "@onesmall/ui": "^0.1.0",
-    "@prisma/client": "^6.16.2",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
     "next": "16.4.3",
     "next-auth": "^4.24.15",
     "prisma": "^7.10.1",

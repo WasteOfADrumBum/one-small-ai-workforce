@@ -31,7 +31,7 @@ This Phase 1 delivery is a deterministic, persisted simulation: it demonstrates 
    cp .env.example .env
    ```
 
-3. Create a PostgreSQL database and set `DATABASE_URL`.
+3. Create a PostgreSQL database and set `DATABASE_URL`. Prisma 7 reads it from `.env` through `prisma.config.ts`, and the app connects through the `@prisma/adapter-pg` driver adapter.
 
 4. Apply schema and seed demo data:
 
