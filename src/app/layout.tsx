@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { getServerSession } from "next-auth";
 import { Badge, ThemeToggle } from "@onesmall/ui";
 import { Providers } from "@/components/providers";
@@ -40,9 +41,13 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
               </div>
               <nav className="osaw-nav-links" aria-label="Primary">
                 {navigation.map((item) => (
-                  <a key={item.href} href={item.href} className="os-btn os-btn-ghost os-btn-sm">
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="os-btn os-btn-ghost os-btn-sm"
+                  >
                     {item.label}
-                  </a>
+                  </Link>
                 ))}
               </nav>
               <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
