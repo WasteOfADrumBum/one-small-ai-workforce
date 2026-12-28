@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
+    "typecheck:ts7": "next typegen && node node_modules/typescript7/bin/tsc --noEmit -p tsconfig.json",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
@@ -42,6 +43,7 @@
     "one-small-modspack": "^2.0.0",
     "prettier": "^3.10.3",
     "typescript": "^5",
+    "typescript7": "npm:typescript@^7.1.2",
     "vitest": "^5.1.2"
   },
   "engines": {
