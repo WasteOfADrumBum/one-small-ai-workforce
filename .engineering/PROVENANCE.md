@@ -8,3 +8,4 @@ One line per pull request, oldest first: `- <date, UTC> | <#PR or branch> | <age
 
 - 2026-12-28 | #17 | claude-duet: made | adopt AI provenance (ai-standards 1.3.0): agent instructions, PR template, this ledger and an advisory check
 - 2026-12-28 | #23 | claude-duet: made | type-check with TypeScript 7 via an alias while Next.js and typescript-eslint stay on 5.x, so Dependabot stops opening failing TS 7 PRs
+- 2026-12-28 | #26 | claude-duet: made | docs say typescript stays on 6.x now that #24 moved it from 5.9 to 6.0.3
