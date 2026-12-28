@@ -38,7 +38,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
-    "jsdom": "^29.1.1",
+    "jsdom": "^31.3.0",
     "one-small-modspack": "^2.0.0",
     "prettier": "^3.10.3",
     "typescript": "^5",
