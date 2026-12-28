@@ -7,4 +7,4 @@ Rules: `.ai/shared/provenance.md` (One Small AI Engineering Standards). Agent id
 One line per pull request, oldest first: `- <date, UTC> | <#PR or branch> | <agent>: <role> | <why>`.
 
 - 2026-12-28 | #17 | claude-duet: made | adopt AI provenance (ai-standards 1.3.0): agent instructions, PR template, this ledger and an advisory check
-- 2026-12-28 | claude/typescript-7 | claude-duet: made | type-check with TypeScript 7 via an alias while Next.js and typescript-eslint stay on 5.x, so Dependabot stops opening failing TS 7 PRs
+- 2026-12-28 | #23 | claude-duet: made | type-check with TypeScript 7 via an alias while Next.js and typescript-eslint stay on 5.x, so Dependabot stops opening failing TS 7 PRs

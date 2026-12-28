@@ -6,7 +6,7 @@ All values are **agent-reported**, not independently verified. Check GitHub befo
 
 - Milestone: Phase 1 demo in the repo; Phase 2 scope not set
 - Active task: none recorded
-- Branch: `claude/typescript-7`
+- Branch: `claude/typescript-7` · PR #23
 - Recorded commit: `da46725` on `main`
 - Last checkpoint: 2026-12-28T20:47:56Z by Claude Code (Claude Duet)
 
@@ -20,7 +20,7 @@ Nothing queued for agents until Joshua Small sets Phase 2 scope and decides on a
 - PR #13 (2026-12-19): ModsPack release check in advisory mode
 - PR #15 (2026-12-26): product, design and threat model docs plus a verify skill; production start refuses default secrets
 - PR #17 (2026-12-28): AI provenance adopted: agents sign commits (AI-Agent trailers), fill the PR Provenance section and append .engineering/PROVENANCE.md; advisory Provenance check added
-- Branch claude/typescript-7 (2026-12-28): TypeScript 7.1.2 type check in CI through a typescript7 alias; typescript stays 5.x for Next.js and typescript-eslint (docs/typescript-7.md); supersedes Dependabot #20
+- PR #23 (2026-12-28): TypeScript 7.1.2 type check in CI through a typescript7 alias; typescript stays 5.x for Next.js and typescript-eslint (docs/typescript-7.md); supersedes Dependabot #20
 
 ## In progress
 
