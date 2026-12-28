@@ -1,27 +1,34 @@
 {
   "stateVersion": 1,
-  "revision": 0,
-  "checkpointId": "init-0000000",
+  "revision": 1,
+  "checkpointId": "handoff-refresh-2026-12-28",
   "projectId": "one-small-ai-workforce",
   "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
   "hub": "https://github.com/WasteOfADrumBum/one-small-engineering",
   "recorded": {
     "branch": "main",
-    "commit": null,
-    "recordedAt": null
+    "commit": "3bf3725f85ef7538e937dce4666ee1197627600f",
+    "recordedAt": "2026-12-28T16:14:09Z"
   },
   "development": {
-    "milestone": null,
+    "milestone": "Phase 1 demo in the repo; Phase 2 scope not set",
     "activeTask": null,
-    "workingBranch": null,
+    "workingBranch": "main",
     "activePr": null,
-    "lastCompleted": [],
+    "lastCompleted": [
+      "PRs #8, #10, #12, #14 (2026-12-23): vitest 5, Prisma 7, grouped updates, Prisma CLI advisories patched",
+      "PR #13 (2026-12-19): ModsPack release check in advisory mode",
+      "PR #15 (2026-12-26): product, design and threat model docs plus a verify skill; production start refuses default secrets"
+    ],
     "inProgress": [],
-    "nextAction": null
+    "nextAction": "Nothing queued for agents until Joshua Small sets Phase 2 scope and decides on a deployment."
   },
   "decisions": {
     "made": [],
-    "constraints": [],
+    "constraints": [
+      "Free tiers only; no spending",
+      "Release approval belongs to Joshua Small"
+    ],
     "unresolved": []
   },
   "verification": {
@@ -29,13 +36,22 @@
     "unverifiedChanges": []
   },
   "handoff": {
-    "lastAgent": null,
-    "checkpointedAt": null,
-    "unfinished": [],
+    "lastAgent": {
+      "tool": "Claude Code",
+      "model": "claude-opus-5-5"
+    },
+    "checkpointedAt": "2026-12-28T16:14:09Z",
+    "unfinished": [
+      "Owner: decide whether to deploy it (no Vercel project exists yet) and at what URL",
+      "Owner: Phase 2 scope (real providers, live GitHub and Jira reads, more operators) and order",
+      "Owner: sign-in for read pages, or keep them public as a demo",
+      "Owner: Protect main ruleset (none on this repo, checked 2026-12-28)",
+      "Owner: return the repo to private once the One Small projects are finished (his plan)"
+    ],
     "blockers": [],
-    "continuation": null,
-    "uncommittedWorkOutsideCheckpoint": "unknown",
-    "persistedBy": "github-api"
+    "continuation": "Trust GitHub over this file. Context docs: docs/PRODUCT.md, docs/DESIGN.md, docs/SECURITY.md (threat model), .claude/skills/verify/SKILL.md.",
+    "uncommittedWorkOutsideCheckpoint": "none",
+    "persistedBy": "local-file"
   },
   "provenance": {
     "claims": "agent_reported",
