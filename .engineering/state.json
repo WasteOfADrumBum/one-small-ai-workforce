@@ -1,25 +1,26 @@
 {
   "stateVersion": 1,
-  "revision": 2,
-  "checkpointId": "provenance-2026-12-28",
+  "revision": 3,
+  "checkpointId": "ts7-2026-12-28",
   "projectId": "one-small-ai-workforce",
   "repository": "https://github.com/WasteOfADrumBum/one-small-ai-workforce",
   "hub": "https://github.com/WasteOfADrumBum/one-small-engineering",
   "recorded": {
     "branch": "main",
-    "commit": "d1c490ad9d6a42fdc943be09c3f82afa74a2b4cc",
-    "recordedAt": "2026-12-28T17:36:37Z"
+    "commit": "da4672548ff62fb973613432115d102505872bde",
+    "recordedAt": "2026-12-28T20:47:56Z"
   },
   "development": {
     "milestone": "Phase 1 demo in the repo; Phase 2 scope not set",
     "activeTask": null,
-    "workingBranch": "main",
+    "workingBranch": "claude/typescript-7",
     "activePr": null,
     "lastCompleted": [
       "PRs #8, #10, #12, #14 (2026-12-23): vitest 5, Prisma 7, grouped updates, Prisma CLI advisories patched",
       "PR #13 (2026-12-19): ModsPack release check in advisory mode",
       "PR #15 (2026-12-26): product, design and threat model docs plus a verify skill; production start refuses default secrets",
-      "PR #17 (2026-12-28): AI provenance adopted: agents sign commits (AI-Agent trailers), fill the PR Provenance section and append .engineering/PROVENANCE.md; advisory Provenance check added"
+      "PR #17 (2026-12-28): AI provenance adopted: agents sign commits (AI-Agent trailers), fill the PR Provenance section and append .engineering/PROVENANCE.md; advisory Provenance check added",
+      "Branch claude/typescript-7 (2026-12-28): TypeScript 7.1.2 type check in CI through a typescript7 alias; typescript stays 5.x for Next.js and typescript-eslint (docs/typescript-7.md); supersedes Dependabot #20"
     ],
     "inProgress": [],
     "nextAction": "Nothing queued for agents until Joshua Small sets Phase 2 scope and decides on a deployment."
@@ -33,7 +34,15 @@
     "unresolved": []
   },
   "verification": {
-    "testsRun": [],
+    "testsRun": [
+      {
+        "command": "npm run lint && npm test && npm run typecheck:ts7 && npm run build",
+        "result": "pass",
+        "commit": null,
+        "at": "2026-12-28T20:47:55Z",
+        "ciRunUrl": null
+      }
+    ],
     "unverifiedChanges": []
   },
   "handoff": {
@@ -41,7 +50,7 @@
       "tool": "Claude Code (Claude Duet)",
       "model": null
     },
-    "checkpointedAt": "2026-12-28T17:36:37Z",
+    "checkpointedAt": "2026-12-28T20:47:56Z",
     "unfinished": [
       "Owner: decide whether to deploy it (no Vercel project exists yet) and at what URL",
       "Owner: Phase 2 scope (real providers, live GitHub and Jira reads, more operators) and order",
