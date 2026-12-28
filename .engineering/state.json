@@ -14,7 +14,7 @@
     "milestone": "Phase 1 demo in the repo; Phase 2 scope not set",
     "activeTask": null,
     "workingBranch": "claude/typescript-7",
-    "activePr": 23,
+    "activePr": null,
     "lastCompleted": [
       "PRs #8, #10, #12, #14 (2026-12-23): vitest 5, Prisma 7, grouped updates, Prisma CLI advisories patched",
       "PR #13 (2026-12-19): ModsPack release check in advisory mode",

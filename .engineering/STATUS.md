@@ -6,7 +6,7 @@ All values are **agent-reported**, not independently verified. Check GitHub befo
 
 - Milestone: Phase 1 demo in the repo; Phase 2 scope not set
 - Active task: none recorded
-- Branch: `claude/typescript-7` · PR #23
+- Branch: `claude/typescript-7`
 - Recorded commit: `da46725` on `main`
 - Last checkpoint: 2026-12-28T20:47:56Z by Claude Code (Claude Duet)
 
