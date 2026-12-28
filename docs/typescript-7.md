@@ -1,12 +1,12 @@
 # TypeScript 7
 
-The code is type-checked with TypeScript 7. Two tools stay on TypeScript 5 until they support 7.
+The code is type-checked with TypeScript 7. Two tools stay on TypeScript 6 until they support 7.
 
 ## What runs on which version
 
 - **TypeScript 7** (`typescript7` in package.json, an npm alias for `typescript@^7`): `npm run typecheck:ts7` generates
   Next.js route types (`next typegen`) and type-checks the project with `tsconfig.json`. CI runs it after Lint.
-- **TypeScript 5** (`typescript` in package.json): `next build` and ESLint (`eslint-config-next` uses typescript-eslint).
+- **TypeScript 6** (`typescript` in package.json): `next build` and ESLint (`eslint-config-next` uses typescript-eslint).
   Both need TypeScript's JavaScript API, which TypeScript 7 does not ship, and typescript-eslint's peer range stops
   below 6.1.
 
