@@ -10,3 +10,4 @@ One line per pull request, oldest first: `- <date, UTC> | <#PR or branch> | <age
 - 2026-12-28 | #23 | claude-duet: made | type-check with TypeScript 7 via an alias while Next.js and typescript-eslint stay on 5.x, so Dependabot stops opening failing TS 7 PRs
 - 2026-12-28 | #26 | claude-duet: made | docs say typescript stays on 6.x now that #24 moved it from 5.9 to 6.0.3
 - 2026-12-30 | #27 | claude-duet: made | Prisma 8 CLI with the app on the Prisma 7 client via prisma7; supersedes red Dependabot #25
+- 2026-12-30 | #28 | claude-duet: made | prevention: Dependabot auto-merge for non-major updates once required checks pass;CodeQL scanning (JavaScript/TypeScript and workflows)
