@@ -1,4 +1,4 @@
-import { defineConfig } from "prisma/config";
+import { defineConfig } from "@prisma/config";
 
 // Prisma 7 no longer reads .env by itself. Load it with Node's built-in
 // loader (no dotenv dependency) when the file exists; CI and hosted

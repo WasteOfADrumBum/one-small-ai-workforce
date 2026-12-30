@@ -12,19 +12,21 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "format": "prettier --check .",
-    "prisma:generate": "prisma generate",
-    "prisma:migrate": "prisma migrate dev",
+    "prisma:generate": "prisma7 generate",
+    "prisma:migrate": "prisma7 migrate dev",
     "db:seed": "node --env-file-if-exists=.env prisma/seed.mjs",
-    "prebuild": "prisma generate",
-    "postinstall": "prisma generate"
+    "prebuild": "prisma7 generate",
+    "postinstall": "prisma7 generate"
   },
   "dependencies": {
     "@onesmall/ui": "^0.6.0",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
+    "@prisma/config": "^7.10.1",
+    "@prisma/prisma7": "^7.10.1",
     "next": "16.5.3",
     "next-auth": "^4.24.15",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "zod": "^4.6.7"
@@ -54,7 +56,11 @@
       "effect": "^3.22.6"
     },
     "prisma": {
-      "mysql2": "^3.27.0"
+      "mysql2": "^3.27.0",
+      "tar": "^8.2.3"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.31"
     }
   }
 }
