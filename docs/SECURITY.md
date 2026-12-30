@@ -61,7 +61,7 @@ There is no root `SECURITY.md` yet. Report a vulnerability privately through Git
 
 - **Vercel (production and preview):** `DATABASE_URL`, `NEXTAUTH_URL`, `NEXTAUTH_SECRET`, `DEMO_AUTH_USERNAME`, `DEMO_AUTH_PASSWORD`. All five must be set explicitly in production; the code defaults exist only for local development.
 - **Local:** the same names in `.env` (template `.env.example`); `prisma.config.ts` and `npm run db:seed` read `DATABASE_URL` from it.
-- **GitHub Actions:** CI needs no repository secrets (`npm run build` runs `prisma generate` without a database).
+- **GitHub Actions:** CI needs no repository secrets (`npm run build` runs `prisma7 generate` without a database).
 
 ## Accepted risks
 

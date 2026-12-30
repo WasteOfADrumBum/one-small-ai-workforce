@@ -25,7 +25,20 @@ updates:
     ignore:
       - dependency-name: typescript
         versions: [">=7.0.0"]
+      # The app runs on the Prisma 7 client through `@prisma/prisma7`; the `prisma` CLI itself is on 8.x.
+      # Prisma 8 is a different ORM, so these stay on 7.x until the data layer moves. See docs/prisma-8.md.
+      - dependency-name: "@prisma/client"
+        versions: [">=8.0.0"]
+      - dependency-name: "@prisma/adapter-pg"
+        versions: [">=8.0.0"]
+      - dependency-name: "@prisma/config"
+        versions: [">=8.0.0"]
+      - dependency-name: "@prisma/prisma7"
+        versions: [">=8.0.0"]
     groups:
+      # The Prisma 7 client, adapter, config and CLI wrapper must stay on the same version.
+      prisma-7:
+        patterns: ["@prisma/client", "@prisma/adapter-pg", "@prisma/config", "@prisma/prisma7"]
       # Minor and patch updates together; majors one at a time so each can be reviewed.
       minor-and-patch:
         update-types: [minor, patch]

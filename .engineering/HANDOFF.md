@@ -1,10 +1,10 @@
-<!-- generated from .engineering/state.json (revision 3) -->
+<!-- generated from .engineering/state.json (revision 4) -->
 
 # Handoff: one-small-ai-workforce
 
 Read this, then **verify against GitHub** (branch head, open PRs, CI) before continuing. Nothing below is independently verified.
 
-- Checkpoint: revision 3, `ts7-2026-12-28`, 2026-12-28T20:47:56Z by Claude Code (Claude Duet)
+- Checkpoint: revision 4, `prisma8-compat-2026-12-30`, 2026-12-30T18:05:27Z by Claude Code (Claude Duet)
 - Written by: a local edit that the agent then pushed; confirm the branch head matches
 - Uncommitted work outside this checkpoint: **none**
 
